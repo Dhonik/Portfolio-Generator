@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PortfolioForge — Developer Portfolio Generator</title>
+    <!-- Google Fonts: Inter & Outfit -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons (CDN) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- FORM PANEL -->
+        <side class="panel-left">
+            <header class="panel-header">
+                <div class="logo">
+                    <i data-lucide="sparkles"></i>
+                    <span>PortfolioForge <strong>AI</strong></span>
+                </div>
+                <p class="tagline">Generate your professional presence instantly.</p>
+            </header>
+
+            <form id="portfolioForm">
+                <div class="form-group">
+                    <label for="nameInput"><i data-lucide="user"></i> Full Name</label>
+                    <input type="text" id="nameInput" placeholder="Jane Doe" autocomplete="off">
+                </div>
+
+                <div class="form-group">
+                    <label for="titleInput"><i data-lucide="briefcase"></i> Professional Title</label>
+                    <input type="text" id="titleInput" placeholder="Senior Software Engineer" autocomplete="off">
+                </div>
+
+                <div class="form-group">
+                    <label for="bioInput"><i data-lucide="file-text"></i> About Me</label>
+                    <textarea id="bioInput" placeholder="Describe your journey, passion, and expertise..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="skillsInput"><i data-lucide="code"></i> Skills (Comma Separated)</label>
+                    <input type="text" id="skillsInput" placeholder="React, Python, AWS, Figma" autocomplete="off">
+                </div>
+
+                <div class="form-group-row">
+                    <div class="form-group">
+                        <label for="emailInput"><i data-lucide="mail"></i> Email</label>
+                        <input type="email" id="emailInput" placeholder="jane@example.com" autocomplete="off">
+                    </div>
+                    <div class="form-group">
+                        <label for="githubInput"><i data-lucide="github"></i> Github User</label>
+                        <input type="text" id="githubInput" placeholder="jane-dev" autocomplete="off">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="linkedinInput"><i data-lucide="linkedin"></i> LinkedIn URL</label>
+                    <input type="text" id="linkedinInput" placeholder="linkedin.com/in/jane" autocomplete="off">
+                </div>
+
+                <div class="project-section">
+                    <h3><i data-lucide="folder"></i> Highlight Project</h3>
+                    <div class="form-group">
+                        <label for="projectTitle">Project Title</label>
+                        <input type="text" id="projectTitle" placeholder="The Levitation Engine" autocomplete="off">
+                    </div>
+                    <div class="form-group">
+                        <label for="projectDesc">Project Description</label>
+                        <textarea id="projectDesc" placeholder="Briefly explain what you built and the impact it had..."></textarea>
+                    </div>
+                </div>
+
+                <button type="button" id="downloadBtn" class="primary-btn">
+                    <i data-lucide="download"></i> Generate & Download HTML
+                </button>
+            </form>
+
+            <footer class="side-footer">
+                <p>&copy; 2026 PortfolioForge</p>
+                <div class="status-indicator">
+                    <span class="dot"></span> LIVE PREVIEW ACTIVE
+                </div>
+            </footer>
+        </side>
+
+        <!-- PREVIEW PANEL -->
+        <main class="panel-right">
+            <div id="previewCard" class="preview-card">
+                <!-- Content will be injected here -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
